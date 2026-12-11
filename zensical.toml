@@ -20,6 +20,16 @@ extra_css = [
   "https://unpkg.com/katex@0/dist/katex.min.css",
 ]
 
+nav = [
+  { "首页" = "index.md" },
+  { "选择性必修1 化学反应原理" = [
+    { "第三章 水溶液中的离子反应与平衡" = [
+      { "第二节 水的电离和溶液的 pH" = [
+        { "第二课时 酸碱中和滴定与滴定分析基础" = "chemical-reaction-principles/acid-base-titration.md" },
+      ] },
+    ] },
+  ] },
+]
 
 [project.theme]
 # variant = "classic"
